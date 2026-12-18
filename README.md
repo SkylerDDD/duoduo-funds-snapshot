@@ -1,5 +1,10 @@
 # 资金页静态快照（只读分享）
 
+**公开链接：** https://skylerddd.github.io/duoduo-funds-snapshot/  
+**仓库：** https://github.com/SkylerDDD/duoduo-funds-snapshot
+
+> 仓库和页面为公开只读，任何拿到链接的人都能查看。
+
 ## 文件
 
 - `funds-latest.html`：最新一份单文件快照（CSS/SVG/数据都在文件里，无 JS、无 API 请求）
